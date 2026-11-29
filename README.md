@@ -93,7 +93,7 @@ art
 
 
 
-<img width="3118" height="2000" alt="1000004415" src="https://github.com/user-attachments/assets/edff35bf-0eb1-47ae-85fb-0f7ecfb5e69f" />
+
 
 
 
