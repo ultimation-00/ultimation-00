@@ -1,40 +1,10 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Redaction+50&pause=1000&color=3951F7A3&width=435&lines=If+I+were+to+show+my+love+physically%2C)](https://git.io/typing-svg)
+<img width="2048" height="2048" alt="1000004424" src="https://github.com/user-attachments/assets/4432f349-c1e2-48ef-909f-5214c03811e2" />
 
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-![1000004096](https://github.com/user-attachments/assets/ef88739b-cfde-495d-8a93-51f31c7bca49)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Redaction+50&pause=1000&color=381A36DD&width=435&lines=Must+it+be+violent%3F)](https://git.io/typing-svg)
 
 
 
