@@ -17,11 +17,11 @@
 
 
 
-.
+           .
 
 
 
-$${\color{white}Welcome \space \color{lightblue}to \space \color{white}my page.}$$
+
 
 
 $${\color{lightblue}w2int `\space}$$
