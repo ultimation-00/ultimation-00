@@ -63,16 +63,28 @@
 
 
 
-                        work in progress!
+<img width="3118" height="2000" alt="1000004415" src="https://github.com/user-attachments/assets/edff35bf-0eb1-47ae-85fb-0f7ecfb5e69f" />
 
 <!--
 **ultimation-00/ultimation-00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
+![1000004286](https://github.com/user-attachments/assets/17b516bb-6a69-497b-ae9f-4141fa9711c2)
+
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+
+- art
+
+
+
+
+
+
+
+<img width="2048" height="2048" alt="1000004414" src="https://github.com/user-attachments/assets/ebdcdbec-16fc-4753-83f0-d6aeebad006c" />
+
+
+I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
