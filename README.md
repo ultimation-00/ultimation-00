@@ -25,7 +25,7 @@
 
 $${\color{lightblue}w2int `\space}$$
 
-\space ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange)
+ .     . ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange)
 
 $${\color{orange}wip}$$
 
