@@ -24,9 +24,9 @@
 $${\color{white}Welcome \space \color{lightblue}to \space \color{white}my page.}$$
 
 
-$${\color{lightblue}w2int \space \colour{orange}wip.}$$
+$${\color{lightblue}w2int `\space}$$
 
-
+$${\color{orange}wip}$$
 
 
 <img width="735" height="550" alt="1000004286" src="https://github.com/user-attachments/assets/b0f316be-641e-404e-85b7-ce6a9b526ee1" />
