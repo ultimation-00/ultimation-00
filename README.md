@@ -21,9 +21,7 @@
 
 
 
-$${\color{white}w2int , \space 
-
-$${\color{lightblue}Wip. \space
+$${\color{white}Welcome \space \color{lightblue}To \space \color{white}My page}$$
 
 
 
