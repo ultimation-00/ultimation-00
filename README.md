@@ -7,13 +7,12 @@
 
 
 
-
 <img width="2048" height="2048" alt="1000004424" src="https://github.com/user-attachments/assets/6f05ba3f-e13c-445f-8f67-5abbc9207146" />
 
 
 
 
-
+$${\space}$$
 
 
 
