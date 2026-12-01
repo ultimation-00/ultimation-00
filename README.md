@@ -42,10 +42,3 @@ $${\color{orange}wip}$$
 ![1000004428](https://github.com/user-attachments/assets/a4eae7fe-84e1-4dfa-b620-9fb711b70e62)
 
 
-$${\space}$$
-
-
-![1000004453](https://github.com/user-attachments/assets/6ceb4756-e74f-4e08-8719-f0234048e871)
-
-
-
