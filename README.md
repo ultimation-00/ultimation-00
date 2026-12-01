@@ -44,6 +44,8 @@ $${\color{orange}wip}$$
 
 $${\space}$$
 
-<img width="2048" height="2048" alt="1000004452" src="https://github.com/user-attachments/assets/141e6b7d-581c-422f-bd4d-85ccfef8c48b" />
+
+![1000004453](https://github.com/user-attachments/assets/6ceb4756-e74f-4e08-8719-f0234048e871)
+
 
 
