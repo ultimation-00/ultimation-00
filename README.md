@@ -1,21 +1,8 @@
-$${\space}$$
 
-
-
-
-
-
-
-
-<img width="640" height="522" alt="1000004515" src="https://github.com/user-attachments/assets/0fc37455-a96a-4f0e-849a-942b642f0ec8" />
-
-
-
+<img width="640" height="522" alt="1000004515" src="https://github.com/user-attachments/assets/9f5e6b9c-e71d-4f08-8c7d-5e9af548b596" />
 
 
 $${\space}$$
-
-
 
 $${\space}$$
 
