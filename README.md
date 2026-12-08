@@ -1,5 +1,6 @@
+<img width="640" height="522" alt="1000004515" src="https://github.com/user-attachments/assets/0fc37455-a96a-4f0e-849a-942b642f0ec8" />
 
-<div class="tenor-gif-embed" data-postid="25923560" data-share-method="host" data-aspect-ratio="1.22605" data-width="100%"><a href="https://tenor.com/view/life-of-luxury-luxury-dark-chester-chester-the-furry-gif-25923560">Life Of Luxury Luxury Dark GIF</a>from <a href="https://tenor.com/search/life+of+luxury-gifs">Life Of Luxury GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
 
 
 
