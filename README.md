@@ -6,7 +6,7 @@ $${\space}$$
 
 
 
-<img width="640" height="522" alt="1000004515" src="https://github.com/user-attachments/assets/99d74701-5e7c-4d8a-9236-a363ced693a7" />
+https://tenor.com/en-GB/view/life-of-luxury-luxury-dark-chester-chester-the-furry-gif-25923560
 
 
 
