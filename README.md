@@ -9,7 +9,8 @@ $${\color{orange}wip}$$
 
 $${\space}$$
 
-<img width="391" height="320" alt="1000004527" src="https://github.com/user-attachments/assets/1908f777-250b-4e40-a32d-29935acfe6ec" />
+$${\space}$$             <img width="640" height="522" alt="1000004515" src="https://github.com/user-attachments/assets/cb156cba-31be-4d6d-85d7-dd48aa0e1c5e" />
+
 
  
 $${\space}$$                     $\color{#f5e9c4}{LoL (Life of Luxury)}$
