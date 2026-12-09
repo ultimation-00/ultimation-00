@@ -24,6 +24,6 @@ ${\space}$
 
 
 
-$${\space}$$           ${\space}$          $\color{#f5e9c4}{LoL (Life of Luxury)}$
+$${\space}$$           ${\space}$          $$\color{#f5e9c4}{LoL (Life of Luxury)}$$
                      
-$${\space}$$           ${\space}$           $\color{#d0bce3}{Chester  kinship!}$
+$${\space}$$           ${\space}$           $$\color{#d0bce3}{Chester  kinship!}$$
