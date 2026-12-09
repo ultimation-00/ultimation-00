@@ -9,7 +9,7 @@ $${\color{orange}wip}$$
 
 $${\space}$$
 
-$${\space}$$ <img width="682" height="399" alt="1000004554" src="https://github.com/user-attachments/assets/9264306e-de56-48aa-a3e8-a5e26ada105b" />
+<img width="682" height="399" alt="1000004554" src="https://github.com/user-attachments/assets/9264306e-de56-48aa-a3e8-a5e26ada105b" />
 
 
 
