@@ -10,7 +10,7 @@ ${\space}$
  
  
  
- $${\space}$$   $${\space}$$ ${\space}$ ${\space}$  ${\space}$   ${\space}$    ${\space}$             ═ ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange) ═
+ $${\space}$$   $${\space}$$ $${\space}$$ ${\space}$  ${\space}$   ${\space}$    ${\space}$             ═ ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange) ═
 
 
 
@@ -23,5 +23,5 @@ ${\space}$
 
 
 
-$${\space}$$           ${\space}$          $$\color{#f5e9c4}{༄    ܀}$$
+$${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$$
                     
