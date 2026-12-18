@@ -18,5 +18,5 @@ ${\space}$
 
 
 
-$${\space}$$           ${\space}$          $$\color{#f5e9c4}{LoL (ฅ^•ﻌ•^ฅ)}$$
+$${\space}$$           ${\space}$          $$\color{#f5e9c4}{༄    ܀}$$
                     
