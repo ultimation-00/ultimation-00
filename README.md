@@ -30,7 +30,8 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
 
 
 <table align="center">
-<img width="2000" height="2000" alt="1000004626" src="https://github.com/user-attachments/assets/fc0c4460-7c5d-4eb6-b923-cc4161572ea4" />
+<img width="2000" height="2000" alt="1000004629" src="https://github.com/user-attachments/assets/27a7fe20-3ac1-4a91-a108-083e77ee88d0" />
+
 
 
 
