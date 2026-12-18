@@ -9,7 +9,10 @@ ${\space}$
  
  
  
-<div align="center"> 
+<div align="center"> width="2000" cellpadding="0" cellspacing="0">
+<tr>
+
+<td width="42%" align="center" valign="middle">
  
  ﻌ ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange) ﻌ
 
