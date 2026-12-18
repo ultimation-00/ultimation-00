@@ -1,19 +1,13 @@
+$${\space}$$       ${\space}$     <img width="2000" height="2000" alt="1000004618" src="https://github.com/user-attachments/assets/964becfb-965b-4cb2-b457-b3d9ee86340e" />
 
 
-$${\color{lightblue}w2int `\space}$$
+
+
+
 
 ${\space}$ $${\space}$$ $${\space}$$ $${\space}$$![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange)
 
-$${\color{orange}wip}$$
 
-
-$${\space}$$
-
-
-
-
-
-<img width="682" height="399" alt="1000004554" src="https://github.com/user-attachments/assets/9264306e-de56-48aa-a3e8-a5e26ada105b" />
 
 
 
@@ -24,6 +18,5 @@ ${\space}$
 
 
 
-$${\space}$$           ${\space}$          $$\color{#f5e9c4}{LoL (Life of Luxury)}$$
-                     
-$${\space}$$           ${\space}$           $$\color{#d0bce3}{Chester  kinship!}$$
+$${\space}$$           ${\space}$          $$\color{#f5e9c4}{LoL (ฅ^•ﻌ•^ฅ)}$$
+                    
