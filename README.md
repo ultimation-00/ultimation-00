@@ -5,16 +5,12 @@ $${\space}$$       ${\space}$    <img width="2000" height="2000" alt="1000004618
 
 ${\space}$
 
-
-
-
  
  
  
  
  
- 
- $${\space}$$      ${\space}$             ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange)
+$${\space}$$          ${\space}$             ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange)
 
 
 
