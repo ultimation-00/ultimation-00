@@ -1,19 +1,10 @@
-$${\space}$$       ${\space}$    <img width="2000" height="2000" alt="1000004618" src="https://github.com/user-attachments/assets/ebccf9dd-a76e-47c5-89aa-94326b54a34c" />
-
-
-
-
-${\space}$
 
  
  
  
- 
-<div align="center"> 
+<div align="center>
 
-
- 
- ﻌ ![](https://komarev.com/ghpvc/?username=ultimation-00&color=orange) ﻌ
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=%E0%B8%85%5E%E2%80%A2%EF%BB%8C%E2%80%A2%5E%E0%B8%85&left_color=%23E7DDCF&right_color=%23836953&format=true)        
 
 
 
