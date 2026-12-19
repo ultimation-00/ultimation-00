@@ -32,6 +32,9 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Metal+Mania&pause=1000&color=AAA29F&background=FFFFFF00&multiline=true&width=435&lines=In+being+alone%2C+I+find+peace%2C)](https://git.io/typing-svg)
 
 
+૮ ˶ˆ ﻌ ˆ˶ ა
+
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Metal+Mania&pause=1000&color=AAA29F&background=FFFFFF00&multiline=true&width=435&lines=But+in+that+peace%2C+I+find+emptiness+and+suffering.)](https://git.io/typing-svg)
 
 
