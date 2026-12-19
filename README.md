@@ -27,7 +27,11 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
 
  <img width="2000" height="2000" alt="1000004702" src="https://github.com/user-attachments/assets/ff4df8e4-5570-417f-bff5-b03d9f6e5918" />
 
-<div align="center">
+ 
   
+  
+  
+  
+  <div align="center"> 
   
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=Metal+Mania&pause=1000&color=AAA29F&background=FFFFFF00&multiline=true&width=435&lines=Wip%2C)](https://git.io/typing-svg)
