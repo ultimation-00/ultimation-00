@@ -25,7 +25,8 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
 
 <div align="side">
 
- <img width="2000" height="2000" alt="1000004629" src="https://github.com/user-attachments/assets/27a7fe20-3ac1-4a91-a108-083e77ee88d0" />
+ <img width="2000" height="2000" alt="1000004702" src="https://github.com/user-attachments/assets/ff4df8e4-5570-417f-bff5-b03d9f6e5918" />
+
 
 
 
