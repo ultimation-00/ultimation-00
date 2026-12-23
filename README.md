@@ -47,4 +47,4 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
 
 <div align="center">
 
-  arghhh thank u @pt-everypony
+  arghhh thank u
