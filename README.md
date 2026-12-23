@@ -34,4 +34,5 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
   
   <div align="center"> 
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Metal+Mania&pause=1000&color=AAA29F&background=FFFFFF00&multiline=true&width=435&lines=Wip%2C)](https://git.io/typing-svg)
+  <img width="461" height="55" alt="1000004705" src="https://github.com/user-attachments/assets/973124a5-9bfe-40bf-bf65-0e0787ba9dfd" />
+
