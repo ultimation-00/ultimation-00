@@ -32,7 +32,19 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
   
   
   
+  
+  
+  
+  
   <div align="center"> 
   
   <img width="461" height="55" alt="1000004705" src="https://github.com/user-attachments/assets/973124a5-9bfe-40bf-bf65-0e0787ba9dfd" />
 
+
+
+
+
+
+<div align="center">
+
+  arghhh thank u @pt-everypony
