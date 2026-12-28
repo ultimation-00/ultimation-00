@@ -25,10 +25,11 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
 
 <div align="side">
 
- <img width="2048" height="2048" alt="1000004734" src="https://github.com/user-attachments/assets/d8f8ac2a-126b-4108-952f-da7b7bcba5a2" />
+ <img width="2048" height="2048" alt="1000004741" src="https://github.com/user-attachments/assets/5b3ad255-e3df-4667-9044-8014d9cf912c" />
 
 
  
+
   
   
   
