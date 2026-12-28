@@ -25,7 +25,8 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
 
 <div align="side">
 
- <img width="2000" height="2000" alt="1000004702" src="https://github.com/user-attachments/assets/ff4df8e4-5570-417f-bff5-b03d9f6e5918" />
+ <img width="2048" height="2048" alt="1000004734" src="https://github.com/user-attachments/assets/d8f8ac2a-126b-4108-952f-da7b7bcba5a2" />
+
 
  
   
@@ -36,9 +37,7 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
   
   
   
-  <div align="center"> 
   
-  <img width="2048" height="2048" alt="1000004734" src="https://github.com/user-attachments/assets/2aa20a1c-31a5-4d58-98f8-63d8d1d71493" />
 
 
 
