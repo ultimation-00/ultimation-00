@@ -38,7 +38,8 @@ $${\space}$$           ${\space}$          $$\color{#f5e9c4}{ˎ◡    彡     }$
   
   <div align="center"> 
   
-  <img width="461" height="55" alt="1000004705" src="https://github.com/user-attachments/assets/973124a5-9bfe-40bf-bf65-0e0787ba9dfd" />
+  <img width="2048" height="2048" alt="1000004734" src="https://github.com/user-attachments/assets/2aa20a1c-31a5-4d58-98f8-63d8d1d71493" />
+
 
 
 
