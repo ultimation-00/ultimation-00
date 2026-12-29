@@ -23,14 +23,11 @@ $${\space}$$
 
 
 
+<img width="150" height="20" alt="1000004804" src="https://github.com/user-attachments/assets/0d3c178b-bff7-43a0-a894-42cb65d29c92" />
 
-<div align="center"> 
-     <img width="99" height="56" alt="1000004805" src="https://github.com/user-attachments/assets/acfea5d8-e687-4d19-80c0-08f7388b2a40"  />
-  
-  ![1000004806](https://github.com/user-attachments/assets/d99e983b-e7ac-4fa0-a104-ecd3bcf6b626) 
+<img width="150" height="20" alt="1000004806" src="https://github.com/user-attachments/assets/06e1895e-693a-43e0-b29e-0955416d13c5" />
 
-  <img width="150" height="20" alt="1000004808" src="https://github.com/user-attachments/assets/9bd2d8ca-c940-4d37-be7f-6186b772dd2c" />
-
+<img width="150" height="20" alt="1000004807" src="https://github.com/user-attachments/assets/99835d83-2865-40c1-aaed-3af8050762ac" />
 
 
 
