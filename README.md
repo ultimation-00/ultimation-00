@@ -9,7 +9,7 @@ $${\space}$$
 
   ![visitors](https://visitor-badge.laobi.icu/badge?page_id=ultimation-00.visitor-badge&left_text=%E1%B4%8B%C9%AA%E1%B4%9B%E1%B4%9B%CA%8Fs&left_color=%237d0062&right_color=%23000000&format=true)
                             
-<div align="center"
+
  <img width="1814" height="1043" alt="1000004777" src="https://github.com/user-attachments/assets/3265c7e4-3fd1-4b0b-bfad-563ab500689d" />
 
 
