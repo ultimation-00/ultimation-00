@@ -1,6 +1,11 @@
 <img width="2716" height="2000" alt="1000004776" src="https://github.com/user-attachments/assets/ef5af60e-fb96-46bd-994c-452ccd12fb96" />
 
 
+
+
+
+
+
 $${\space}$$
 
 
@@ -14,6 +19,30 @@ $${\space}$$
 
 
  
+
+
+
+
+
+
+
+
+
+<img width="1762" height="1043" alt="1000004781" src="https://github.com/user-attachments/assets/edf7bede-abc3-48df-925b-c6bb5b73912c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ${\space}$
 
 
