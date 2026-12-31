@@ -62,7 +62,7 @@ $${\space}$$           ${\space}$          $$\color{#f20771}{ˎ◡    彡     }$
                     
 
   
-  <img width="300" height="300" alt="1000004840" align="left" src="https://github.com/user-attachments/assets/bd24a151-3347-498d-865e-59379e9359ad" />
+  <img width="500" height="500" alt="1000004840" align="left" src="https://github.com/user-attachments/assets/bd24a151-3347-498d-865e-59379e9359ad" />
 
 
 
