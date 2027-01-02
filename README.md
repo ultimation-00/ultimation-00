@@ -64,7 +64,7 @@ ${\space}$
 $${\space}$$           ${\space}$          $$\color{#f20771}{ˎ◡    彡     } $${\space}$$
 
 
-<img width="300" height="495" alt="1000004880" src="https://github.com/user-attachments/assets/a84662b6-d31f-4be2-bdfb-18b3ddc55033" />
+<img width="300" height="490" alt="1000004880" src="https://github.com/user-attachments/assets/a84662b6-d31f-4be2-bdfb-18b3ddc55033" />
 
 
 
