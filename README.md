@@ -56,15 +56,8 @@ $${\space}$$
 
 
 
-${\space}$
 
-
-
-
-$${\space}$$           ${\space}$          $$\color{#f20771}{ˎ◡    彡     }
-
-
-<img width="300" height="480" alt="1000004880" src="https://github.com/user-attachments/assets/a84662b6-d31f-4be2-bdfb-18b3ddc55033" />
+<img width="309" height="480" alt="1000004880" src="https://github.com/user-attachments/assets/a84662b6-d31f-4be2-bdfb-18b3ddc55033" />
 
 
 
@@ -73,7 +66,7 @@ $${\space}$$           ${\space}$          $$\color{#f20771}{ˎ◡    彡     }
 <table>
 <tr>
   <th>
-   ˋ༝ 𝖺𝖻𝗈𝗎𝗍 𝒎𝒆 ┈┈ ༝ˊ˙
+   $$\color{#f20771}{ˋ༝ 𝖺𝖻𝗈𝗎𝗍 𝒎𝒆 ┈┈ ༝ˊ˙}$$
 
 $${\space}$$
 
