@@ -98,4 +98,4 @@ $${\space}$$
 
 
 
-<img width="1600" height="2680" alt="1000004920" src="https://github.com/user-attachments/assets/6e18acaa-0566-45f1-b73d-c6164a689dbd" />
+<img width="309" height="480" alt="1000004920" src="https://github.com/user-attachments/assets/6e18acaa-0566-45f1-b73d-c6164a689dbd" />
